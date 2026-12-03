@@ -41,17 +41,11 @@ function Game() {
 
       <div className="legend">
         <div className="legend-item">
-          <div
-            className="legend-swatch"
-            // style="background: var(--player-one)"
-          ></div>
+          <div className="legend-swatch player-one"></div>
           Player One
         </div>
         <div className="legend-item">
-          <div
-            className="legend-swatch"
-            //  style="background: var(--player-two)"
-          ></div>
+          <div className="legend-swatch player-two"></div>
           Player Two
         </div>
       </div>

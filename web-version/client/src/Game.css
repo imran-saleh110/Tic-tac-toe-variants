@@ -137,3 +137,11 @@ header h1 {
   height: 20px;
   border-radius: 3px 3px 2px 2px;
 }
+
+.player-one{
+  background-color: var(--player-one);
+}
+
+.player-two{
+  background-color: var(--player-two);
+}
