@@ -1,24 +1,3 @@
-:root {
-  --bg: #0f0f0f;
-  --surface: #1a1a1a;
-  --surface-hover: #252525;
-  --border: #333;
-  --text: #e0e0e0;
-  --text-muted: #888;
-  --available: #2a2a2a;
-  --available-hover: #3a3a3a;
-  --player-one: #c0392b;
-  --player-two: #e06c00;
-  --accent: #4fc3f7;
-  --font: "SF Mono", "Fira Code", "Cascadia Code", monospace;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 .body {
   font-family: var(--font);
   background-color: var(--bg);
