@@ -1,10 +1,20 @@
+BINARY_NAME := tic-tac-toe
+BUILD_DIR := bin
+
+.PHONY: all build run test clean
+
+all: build
+
 build:
-	@go build -o bin/
+	@mkdir -p $(BUILD_DIR)
+	@go build -o $(BUILD_DIR)/$(BINARY_NAME) ./cmd
 
-
-run: build
-	@./bin/tic-tac-toe
-
+run:
+	@go run ./cmd
 
 test:
 	@go test -v ./...
+
+clean:
+	@rm -rf $(BUILD_DIR)
+
